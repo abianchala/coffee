@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brew Bliss Cafe - Fresh Coffee, Happy Moments">
+    <title>Brew Bliss Cafe - Premium Coffee Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">☕ Brew Bliss</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== HERO BANNER ===== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Brew Bliss Cafe</h1>
+            <p class="hero-tagline">Fresh Coffee, Happy Moments</p>
+            <button class="cta-button" onclick="scrollToSection('menu')">Explore Our Menu</button>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Welcome to Brew Bliss Cafe, where we believe every cup of coffee tells a story. 
+                        Founded in 2015, we've been dedicated to serving the finest quality coffee to our community. 
+                        Our mission is to create a warm, welcoming space where friends become family and strangers 
+                        become friends over a perfect cup of coffee.
+                    </p>
+                    <p>
+                        Each bean is carefully selected from sustainable sources around the world, 
+                        roasted fresh in our in-house roastery, and brewed with passion and precision. 
+                        Whether you're a coffee connoisseur or just looking for a cozy spot to relax, 
+                        Brew Bliss Cafe is your destination for authentic, delicious coffee.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1495474472645-4d71bcdd2085?w=500&h=400&fit=crop" 
+                         alt="Coffee shop interior" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU SECTION ===== -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Handcrafted coffee for every moment</p>
+            <div class="menu-grid">
+                <!-- Espresso -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&w=400&h=300&fit=crop" 
+                         alt="Espresso" class="menu-image">
+                    <div class="menu-info">
+                        <h3 class="menu-name">Espresso</h3>
+                        <p class="menu-price">$3.50</p>
+                        <p class="menu-description">
+                            Bold, rich, and intense. A shot of pure coffee perfection that packs a powerful punch.
+                        </p>
+                        <button class="order-button" onclick="addToOrder('Espresso', '$3.50')">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Cappuccino -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1517668808822-9ebb02ae2a0e?w=400&h=300&fit=crop" 
+                         alt="Cappuccino" class="menu-image">
+                    <div class="menu-info">
+                        <h3 class="menu-name">Cappuccino</h3>
+                        <p class="menu-price">$4.50</p>
+                        <p class="menu-description">
+                            A perfect balance of espresso and velvety steamed milk, topped with silky foam.
+                        </p>
+                        <button class="order-button" onclick="addToOrder('Cappuccino', '$4.50')">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Latte -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&w=400&h=300&fit=crop" 
+                         alt="Latte" class="menu-image">
+                    <div class="menu-info">
+                        <h3 class="menu-name">Latte</h3>
+                        <p class="menu-price">$4.75</p>
+                        <p class="menu-description">
+                            Smooth and creamy with espresso and steamed milk in the perfect ratio.
+                        </p>
+                        <button class="order-button" onclick="addToOrder('Latte', '$4.75')">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Americano -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?ixlib=rb-4.0.3&w=400&h=300&fit=crop" 
+                         alt="Americano" class="menu-image">
+                    <div class="menu-info">
+                        <h3 class="menu-name">Americano</h3>
+                        <p class="menu-price">$3.75</p>
+                        <p class="menu-description">
+                            Espresso shots diluted with hot water, delivering a strong, clean coffee flavor.
+                        </p>
+                        <button class="order-button" onclick="addToOrder('Americano', '$3.75')">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Mocha -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&w=400&h=300&fit=crop" 
+                         alt="Mocha" class="menu-image">
+                    <div class="menu-info">
+                        <h3 class="menu-name">Mocha</h3>
+                        <p class="menu-price">$5.00</p>
+                        <p class="menu-description">
+                            Indulgent blend of espresso, steamed milk, and rich chocolate for the ultimate treat.
+                        </p>
+                        <button class="order-button" onclick="addToOrder('Mocha', '$5.00')">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Cold Brew (Bonus) -->
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" 
+                         alt="Cold Brew" class="menu-image">
+                    <div class="menu-info">
+                        <h3 class="menu-name">Cold Brew</h3>
+                        <p class="menu-price">$4.25</p>
+                        <p class="menu-description">
+                            Smooth, chilled coffee brewed with cold water. Perfect for those warm summer days.
+                        </p>
+                        <button class="order-button" onclick="addToOrder('Cold Brew', '$4.25')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "The best coffee in town! Every visit feels like coming home. The baristas are friendly, 
+                        and the ambiance is perfect for both working and relaxing. Highly recommend!"
+                    </p>
+                    <p class="testimonial-author">- Sarah Martinez</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "I've tried coffee everywhere, and Brew Bliss consistently delivers the best quality. 
+                        Their commitment to sourcing ethical, premium beans really shows in every sip."
+                    </p>
+                    <p class="testimonial-author">- James Chen</p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "This is my morning ritual. The atmosphere is cozy, the service is excellent, and the 
+                        coffee never disappoints. Brew Bliss has become my favorite spot in the city!"
+                    </p>
+                    <p class="testimonial-author">- Emma Thompson</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you</p>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            placeholder="Your name" 
+                            required
+                            minlength="2"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="your.email@example.com" 
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            placeholder="Tell us your thoughts..." 
+                            rows="5" 
+                            required
+                            minlength="10"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📍 Location</h3>
+                        <p>123 Coffee Street<br>Brew City, BC 12345</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>⏰ Hours</h3>
+                        <p>Mon-Fri: 6:00 AM - 8:00 PM<br>Sat-Sun: 8:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Success Message -->
+            <div id="successMessage" class="success-message hidden">
+                <div class="success-content">
+                    <h3>✓ Thank You!</h3>
+                    <p>Your message has been sent successfully. We'll get back to you soon!</p>
+                    <button class="close-button" onclick="closeSuccessMessage()">Close</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>☕ Brew Bliss Cafe</h3>
+                    <p>Crafting perfect moments, one cup at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" title="Facebook" class="social-icon">f</a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram" class="social-icon">📷</a>
+                        <a href="https://twitter.com" target="_blank" title="Twitter" class="social-icon">𝕏</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Brew Bliss Cafe. All rights reserved. | Crafted with ☕ and ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
